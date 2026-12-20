@@ -53,6 +53,3 @@ JWST and other telescopes observe the same object in many wavelength filters, an
 
 Images from the Digitized Sky Survey, retrieved from the ESO archive.
 
-## Author
-
-Eleanor Males · [GitHub link] · [LinkedIn link]

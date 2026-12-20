@@ -2,7 +2,7 @@
 
 A Python tool that turns astronomical FITS files from the [MAST portal](https://mast.stsci.edu/) into viewable images, for any sky coordinates, one filter at a time. Comparing the same object across wavelengths (for example infrared vs blue visible light) shows which structures in nebulae, galaxies and clusters are visible in which part of the spectrum.
 
-![Example output](images/example.png)
+![Example output](images/ngc2070.png)
 <!-- Replace with your best image: ideally the same object in 2-3 filters side by side, with a caption saying which filters. -->
 
 ## What it does

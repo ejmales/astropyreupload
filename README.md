@@ -17,11 +17,9 @@ A Python tool that turns astronomical FITS files from the [MAST portal](https://
 
 ## What it does
 
-- Takes a set of sky coordinates (or an object name) as input
-- Retrieves the matching FITS data from MAST
-- Reads the image data with Astropy and scales it for display
-- Renders an image for each available filter with Matplotlib
-- [Saves the images to `output/` / displays them side by side, whichever your code does]
+- Takes a FITS file for any set of coordinates
+- Reads the image data with Astropy
+- Renders an image with Matplotlib
 
 ## Why
 
@@ -29,51 +27,16 @@ JWST and other telescopes observe the same object in many wavelength filters, an
 
 ## Requirements
 
-- Python 3.[x]+
+- Python 3.14.7+
 - [Astropy](https://www.astropy.org/)
 - [Matplotlib](https://matplotlib.org/)
 - NumPy
-- [Astroquery, if you use it to download from MAST]
-
-```bash
-pip install astropy matplotlib numpy [astroquery]
-```
-
-## Usage
-
-```bash
-python [your_script_name].py
-```
-
-[Show exactly how you give it the coordinates. For example:]
-
-```python
-# Example: [object name] at RA = [..], Dec = [..]
-make_images(ra=[..], dec=[..])
-```
-
-## Example results
-
-| Filter | Wavelength | What it shows |
-|--------|------------|---------------|
-| [e.g. F200W] | [e.g. near-infrared] | [e.g. dust-penetrating structure] |
-| [e.g. F090W] | [e.g. visible/blue] | [e.g. hot young stars] |
-
-<!-- Add 1-2 sentences on something you actually observed, e.g. "In [object], the dark dust lanes visible in blue light become transparent in the infrared, revealing background stars." -->
-
-## How it works
-
-1. **Query:** coordinates are sent to MAST to find observations covering that position.
-2. **Download:** the FITS files for each filter are fetched.
-3. **Read:** Astropy loads the pixel data and header (which holds the filter and instrument information).
-4. **Scale:** [describe your scaling, e.g. percentile clipping, log or asinh stretch] so faint structure is visible.
-5. **Plot:** Matplotlib renders each filter as an image.
 
 ## Limitations and ideas for future work
 
-- [e.g. Only handles one observation per filter at a time]
-- [e.g. Images are displayed in greyscale, not combined into a colour composite]
-- Possible extension: combine three filters into an RGB composite image
+- Does not yet retrieve the fits file from MAST itself, the file must be saved by the user.
+- Images are displayed in greyscale, not combined into a colour composite
+- Could combine three filters into an RGB composite image?
 
 ## Acknowledgements
 

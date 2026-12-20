@@ -38,10 +38,9 @@ JWST and other telescopes observe the same object in many wavelength filters, an
 
 ## Requirements
 
-- Python 3.14.7+
+- Python 3.14+
 - AstroPy
 - Matplotlib
-- NumPy
 
 ## Limitations and ideas for future work
 

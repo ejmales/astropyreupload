@@ -5,12 +5,16 @@ A Python tool that turns astronomical FITS files from the ESO Digitized Sky Surv
 <table>
   <tr>
     <td align="center">
-      <img src="ngc2070.png" width="400"><br>
-      <em>NGC 2070, DSS-1</em>
+      <img src="veilnebulablue.png" width="400"><br>
+      <em>Veil Nebula, DSS-2-blue</em>
     </td>
     <td align="center">
-      <img src="ngc2070red.png" width="400"><br>
-      <em>NGC 2070, DSS-2-red</em>
+      <img src="veilnebulared.png" width="400"><br>
+      <em>Veil Nebula, DSS-2-red</em>
+    </td>
+    <td align="center">
+      <img src="veilnebulair.png" width="400"><br>
+      <em>Veil Nebula, DSS-2-infrared</em>
     </td>
   </tr>
 </table>

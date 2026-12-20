@@ -1,5 +1,5 @@
 from astropy.io import fits 
-file= 'ngc2070.fits'
+file= '[].fits'
 fits_file = fits.open(file)
 print(fits_file)
 image_data = fits_file[0].data
